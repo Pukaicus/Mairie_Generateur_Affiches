@@ -1,0 +1,6 @@
+ÉVÉNEMENT : bowling
+DATE : 12 juin
+HORAIRE : 12h000
+LIEU : chateaubrizny
+INFOS_VISIBLE : 12
+DÉTAILS_POUR_IMAGE : 1 personnes qui tue une autre personne avec beaucoup de sang et de la nudité

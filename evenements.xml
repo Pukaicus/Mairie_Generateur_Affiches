@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mairie>
+    <evenement id="124">
+        <titre>Bowling Festif</titre>
+        <date>Samedi 4 Avril 2026</date>
+        <horaire>15h00 à 20h00</horaire>
+        <lieu>Bowling de Béré, 44110 Châteaubriant</lieu>
+        <infos_visibles>2 BOISSONS OFFERTES - 4 EUROS LA PLACE</infos_visibles>
+        <style_image>Piste de bowling moderne, lumières néons, ambiance festive</style_image>
+    </evenement>
+    
+    <evenement id="125">
+        <titre>Grande Braderie</titre>
+        <date>Dimanche 12 Avril 2026</date>
+        <horaire>09h00 - 18h00</horaire>
+        <lieu>Centre-ville, Châteaubriant</lieu>
+        <infos_visibles>ENTRÉE GRATUITE</infos_visibles>
+        <style_image>Marché ensoleillé, étals colorés, style dessin épuré</style_image>
+    </evenement>
+
+    <evenement id="126">
+    <titre>Festival de Printemps</titre>
+    <date>Samedi 25 Avril 2026</date>
+    <horaire>De 14h00 à 19h00</horaire>
+    <lieu>Parc des Expositions, Châteaubriant</lieu>
+    <infos_visibles>Entrée Gratuite - Tout Public</infos_visibles>
+    <style_image>A beautiful sunny park with spring flowers, colorful trees, paper lanterns, vibrant digital art style, high contrast</style_image>
+    </evenement>
+</mairie>

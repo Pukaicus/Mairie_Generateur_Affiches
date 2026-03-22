@@ -1,0 +1,56 @@
+ANALYSEUR ET GÉNÉRATEUR D'AFFICHES - MAIRIE DE CHÂTEAUBRIANT
+
+
+Présentation
+Ce logiciel permet de générer automatiquement des affiches professionnelles pour les événements de la ville à partir d'un fichier centralisé (XML). Il utilise l'Intelligence Artificielle (Modèle Flux.1) pour créer des visuels uniques et applique trois styles graphiques différents pour chaque demande.
+
+
+Guide d'Utilisation Rapide
+Préparation : Assurez-vous que vos événements sont listés dans le fichier evenements.xml avec un identifiant (ID) unique.
+
+Lancement : Double-cliquez sur le fichier Lancer_Analyseur.bat. (Nul besoin d'ouvrir VS Code ou de connaître Python).
+
+Saisie : Entrez simplement l'ID de l'événement (ex: 125) et appuyez sur Entrée.
+
+Résultat : Attendez environ 10 secondes. Le dossier resultats_affiches s'ouvrira automatiquement avec vos 3 affiches prêtes à l'emploi (nommées ID_image_1/2/3.jpg).
+
+⚠️
+Gestion des Crédits IA (Quota Gratuit)
+Pour fonctionner gratuitement, ce logiciel utilise les serveurs de calcul de Hugging Face.
+
+Important : L'IA de haute performance n'est pas illimitée. Chaque compte gratuit possède un quota mensuel (environ 10 à 30 images selon la complexité).
+
+Si le logiciel affiche l'erreur 402 (Payment Required) :
+Cela signifie que le quota du compte actuel est épuisé. Pour continuer à générer des affiches gratuitement :
+
+Créez un nouveau compte gratuit sur HuggingFace.co.
+
+Générez un nouveau Token d'accès (Access Token).
+
+Ouvrez le fichier token.txt (ou modifiez la variable au début du code) et remplacez l'ancien jeton par le nouveau.
+
+Note : Pour un usage quotidien intensif, un abonnement Pro sur le compte de la mairie est recommandé pour lever toutes les limites.
+
+
+
+Par lancement de l'Analyseur : Comme tu génères 3 styles à chaque fois, cela compte pour 3 images.
+
+Total d'événements : Tu peux traiter environ 10 à 15 événements du XML par mois et par compte.
+
+1 compte par mois 15 d'images peut être generer, 5 évenments 
+
+CONSEILS : si 3 comptes alors 15 évenements par mois donc 45 photos gratuite 
+
+Abonnement pro environ 10 euros dont 500 a 1000 images par mois
+
+Abonnement entreprise eviron 22 euros illimité + haute priorité 
+
+
+Structure des Fichiers
+Lancer_Analyseur.bat : Le bouton de démarrage pour l'utilisateur.
+
+generateur.py : Le cerveau du logiciel (Moteur IA et Rendu graphique).
+
+evenements.xml : La base de données des événements à remplir.
+
+resultats_affiches/ : Le dossier où sont stockées les créations finales.
